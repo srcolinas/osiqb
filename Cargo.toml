@@ -1,0 +1,15 @@
+[package]
+name = "osiqb"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/your-org/osi-sm"
+rust-version = "1.74"
+description = "OSI semantic models and SQL dialect converters for semantic layer queries."
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+validator = { version = "0.19", features = ["derive"] }
+thiserror = "2.0"
